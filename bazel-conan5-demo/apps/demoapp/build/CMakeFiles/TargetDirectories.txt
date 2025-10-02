@@ -1,0 +1,3 @@
+/home/ilg/bazel-conan/bazel-conan5-demo/apps/demoapp/build/CMakeFiles/demoapp.dir
+/home/ilg/bazel-conan/bazel-conan5-demo/apps/demoapp/build/CMakeFiles/edit_cache.dir
+/home/ilg/bazel-conan/bazel-conan5-demo/apps/demoapp/build/CMakeFiles/rebuild_cache.dir

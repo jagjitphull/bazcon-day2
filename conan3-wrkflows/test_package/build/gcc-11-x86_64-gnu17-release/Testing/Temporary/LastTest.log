@@ -1,0 +1,19 @@
+Start testing: Sep 16 16:08 IST
+----------------------------------------------------------
+1/1 Testing: run_example
+1/1 Test: run_example
+Command: "/home/ilg/bazel-conan/conan3-wrkflows/test_package/build/gcc-11-x86_64-gnu17-release/example"
+Directory: /home/ilg/bazel-conan/conan3-wrkflows/test_package/build/gcc-11-x86_64-gnu17-release
+"run_example" start time: Sep 16 16:08 IST
+Output:
+----------------------------------------------------------
+hello from hello/1.0.0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"run_example" end time: Sep 16 16:08 IST
+"run_example" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Sep 16 16:08 IST

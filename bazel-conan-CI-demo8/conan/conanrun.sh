@@ -1,0 +1,1 @@
+. "/home/ilg/bazel-conan/bazel-conan-CI-demo8/conan/conanrunenv-release-x86_64.sh"

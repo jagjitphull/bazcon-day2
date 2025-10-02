@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ilg/bazel-conan/conan3-wrkflows/test_package/build/gcc-11-x86_64-gnu17-release/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

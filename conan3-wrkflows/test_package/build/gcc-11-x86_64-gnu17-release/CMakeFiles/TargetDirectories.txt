@@ -1,0 +1,4 @@
+/home/ilg/bazel-conan/conan3-wrkflows/test_package/build/gcc-11-x86_64-gnu17-release/CMakeFiles/example.dir
+/home/ilg/bazel-conan/conan3-wrkflows/test_package/build/gcc-11-x86_64-gnu17-release/CMakeFiles/test.dir
+/home/ilg/bazel-conan/conan3-wrkflows/test_package/build/gcc-11-x86_64-gnu17-release/CMakeFiles/edit_cache.dir
+/home/ilg/bazel-conan/conan3-wrkflows/test_package/build/gcc-11-x86_64-gnu17-release/CMakeFiles/rebuild_cache.dir

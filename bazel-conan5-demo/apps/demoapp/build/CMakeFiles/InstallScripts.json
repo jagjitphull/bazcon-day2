@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ilg/bazel-conan/bazel-conan5-demo/apps/demoapp/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

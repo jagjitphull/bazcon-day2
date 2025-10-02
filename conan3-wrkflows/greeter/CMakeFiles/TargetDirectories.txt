@@ -1,0 +1,3 @@
+/home/ilg/bazel-conan/conan3-wrkflows/greeter/CMakeFiles/greeter.dir
+/home/ilg/bazel-conan/conan3-wrkflows/greeter/CMakeFiles/edit_cache.dir
+/home/ilg/bazel-conan/conan3-wrkflows/greeter/CMakeFiles/rebuild_cache.dir

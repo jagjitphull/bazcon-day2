@@ -1,0 +1,1 @@
+. "/home/ilg/bazel-conan/conan0/build/conanbuildenv-release-x86_64.sh"

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ilg/bazel-conan/conan3-wrkflows/greeter/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
